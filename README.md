@@ -128,3 +128,16 @@ Many of the GNSS tools, I/O handlers, and message de/encoders are inherited from
 
 The GICI-LIB software package is distributed under [GPL v3](https://www.gnu.org/licenses/gpl-3.0.html) license. Users are freedom to modify and distribute the software as they see fit, provided that they adhere to the terms and conditions set forth in the license. This includes the ability to incorporate or use GICI-LIB with other software, whether for non-commercial or commercial purposes. However, any modifications or derivative works must also be distributed under the GPL v3 license, ensuring that the software remains free and accessible to all users.
 
+
+## 6. Low-altitude control platform demo
+
+A lightweight low-altitude control platform demo is available at [`low_altitude_platform/`](./low_altitude_platform).
+
+Run:
+
+```bash
+cd low_altitude_platform
+python3 server.py
+```
+
+Then open <http://localhost:8088>.

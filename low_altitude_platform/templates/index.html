@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>低空管控平台</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>低空管控平台（演示版）</h1>
+    <p>无人机飞行计划审批与地理围栏管理</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>新建飞行计划</h2>
+      <form id="planForm">
+        <div class="grid">
+          <label>无人机编号<input name="drone_id" required placeholder="例如 UAV-2026" /></label>
+          <label>运营单位<input name="operator" required placeholder="例如 城市巡检中心" /></label>
+          <label>高度上限（m）<input name="altitude_limit" type="number" min="1" max="300" required /></label>
+          <label>作业空域<input name="area_name" required placeholder="例如 城市通航试验区" /></label>
+        </div>
+        <button type="submit">提交计划</button>
+      </form>
+      <p id="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>飞行计划列表</h2>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>无人机</th><th>单位</th><th>高度</th><th>空域</th><th>状态</th><th>操作</th></tr>
+        </thead>
+        <tbody id="plans"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>地理围栏</h2>
+      <table>
+        <thead>
+          <tr><th>名称</th><th>最大高度</th><th>中心点</th><th>半径</th></tr>
+        </thead>
+        <tbody id="fences"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
